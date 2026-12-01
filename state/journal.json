@@ -2,77 +2,16 @@
  "version": 1,
  "start_date": "2026-11-06",
  "last_bar": {
-  "USA500IDXUSD": "2026-11-27",
-  "USATECHIDXUSD": "2026-11-27",
-  "USA30IDXUSD": "2026-11-27",
-  "DEUIDXEUR": "2026-11-27",
-  "GBRIDXGBP": "2026-11-27",
-  "JPNIDXJPY": "2026-11-27"
+  "USA500IDXUSD": "2026-11-30",
+  "USATECHIDXUSD": "2026-11-30",
+  "USA30IDXUSD": "2026-11-30",
+  "DEUIDXEUR": "2026-11-30",
+  "GBRIDXGBP": "2026-11-30",
+  "JPNIDXJPY": "2026-11-30"
  },
  "balance": 10000.0,
- "positions": {
-  "DEUIDXEUR": {
-   "id": 2,
-   "code": "DEUIDXEUR",
-   "name": "GER40",
-   "ccy": "EUR",
-   "taken": true,
-   "signal_date": "2026-11-18",
-   "signal_rsi": 3.8189101091927995,
-   "signal_close": 25812.077,
-   "entry_date": "2026-11-19",
-   "entry": 25812.590799125,
-   "assumed_entry": 25812.590799125,
-   "entry_source": "assumed",
-   "stop": 24440.96,
-   "units": 0.09,
-   "lots": 0.09,
-   "too_small": false,
-   "financing": 2.720572161231822,
-   "marks": [
-    [
-     "2026-11-19",
-     25250.499
-    ],
-    [
-     "2026-11-20",
-     24565.199
-    ],
-    [
-     "2026-11-23",
-     25358.988
-    ],
-    [
-     "2026-11-24",
-     25148.766
-    ],
-    [
-     "2026-11-25",
-     25178.066
-    ],
-    [
-     "2026-11-26",
-     25237.299
-    ],
-    [
-     "2026-11-27",
-     25487.566
-    ]
-   ],
-   "notes": []
-  }
- },
- "pending": {
-  "DEUIDXEUR": {
-   "side": "sell",
-   "id": 2,
-   "signal_date": "2026-11-27",
-   "close": 25487.566,
-   "why": "the 2-day RSI closed at 84.6, above 70",
-   "borderline": null,
-   "user_fill": null
-  }
- },
+ "positions": {},
+ "pending": {},
  "trades": [
   {
    "id": 1,
@@ -163,6 +102,66 @@
    "ret_pct": -0.021762989490603513,
    "pnl": -3.421973109719784,
    "days_held": 7
+  },
+  {
+   "id": 2,
+   "code": "DEUIDXEUR",
+   "name": "GER40",
+   "ccy": "EUR",
+   "taken": true,
+   "signal_date": "2026-11-18",
+   "signal_rsi": 3.8189101091927995,
+   "signal_close": 25812.077,
+   "entry_date": "2026-11-19",
+   "entry": 25812.590799125,
+   "assumed_entry": 25812.590799125,
+   "entry_source": "assumed",
+   "stop": 24440.96,
+   "units": 0.09,
+   "lots": 0.09,
+   "too_small": false,
+   "financing": 2.720572161231822,
+   "marks": [
+    [
+     "2026-11-19",
+     25250.499
+    ],
+    [
+     "2026-11-20",
+     24565.199
+    ],
+    [
+     "2026-11-23",
+     25358.988
+    ],
+    [
+     "2026-11-24",
+     25148.766
+    ],
+    [
+     "2026-11-25",
+     25178.066
+    ],
+    [
+     "2026-11-26",
+     25237.299
+    ],
+    [
+     "2026-11-27",
+     25487.566
+    ]
+   ],
+   "notes": [],
+   "exit_why": "the 2-day RSI closed at 84.6, above 70",
+   "assumed_exit": 25503.486095075,
+   "exit_date": "2026-11-30",
+   "exit": 25503.486095075,
+   "exit_source": "assumed",
+   "reason": "signal",
+   "conv": 1.08825,
+   "ret_pct": -1.1974958517549372,
+   "pnl": -32.995059637648744,
+   "days_held": 11
   }
  ],
  "notes": [],
@@ -170,7 +169,7 @@
  "next_id": 4,
  "reminded_on": "2026-11-30",
  "last_reply": "11 Nov 2026 16:18",
- "last_sent": "30 Nov 2026 18:05",
- "balance_month": "2026-11",
- "last_morning": "2026-11-28"
+ "last_sent": "01 Dec 2026 09:05",
+ "balance_month": "2026-12",
+ "last_morning": "2026-12-01"
 }
