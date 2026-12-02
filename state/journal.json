@@ -2,12 +2,12 @@
  "version": 1,
  "start_date": "2026-11-06",
  "last_bar": {
-  "USA500IDXUSD": "2026-11-30",
-  "USATECHIDXUSD": "2026-11-30",
-  "USA30IDXUSD": "2026-11-30",
-  "DEUIDXEUR": "2026-11-30",
-  "GBRIDXGBP": "2026-11-30",
-  "JPNIDXJPY": "2026-11-30"
+  "USA500IDXUSD": "2026-12-01",
+  "USATECHIDXUSD": "2026-12-01",
+  "USA30IDXUSD": "2026-12-01",
+  "DEUIDXEUR": "2026-12-01",
+  "GBRIDXGBP": "2026-12-01",
+  "JPNIDXJPY": "2026-12-01"
  },
  "balance": 10000.0,
  "positions": {},
@@ -169,7 +169,7 @@
  "next_id": 4,
  "reminded_on": "2026-12-01",
  "last_reply": "11 Nov 2026 16:18",
- "last_sent": "02 Dec 2026 07:20",
+ "last_sent": "02 Dec 2026 09:05",
  "balance_month": "2026-12",
- "last_morning": "2026-12-01"
+ "last_morning": "2026-12-02"
 }
